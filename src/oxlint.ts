@@ -521,11 +521,13 @@ export const lib: OxlintOverride = {
   },
 }
 
+export const FILES_TEST = [
+  '**/__tests__/**/*.{js,ts,jsx,tsx}',
+  '**/*.{spec,test,bench,benchmark,e2e}.{js,ts,jsx,tsx}',
+]
+
 export const vitest: OxlintOverride = {
-  files: [
-    '**/__tests__/**/*.{js,ts,jsx,tsx}',
-    '**/*.{spec,test,bench,benchmark,e2e}.{js,ts,jsx,tsx}',
-  ],
+  files: FILES_TEST,
   plugins: ['vitest'],
   rules: {
     'eslint/no-await-in-loop': 'off',
